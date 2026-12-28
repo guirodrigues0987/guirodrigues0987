@@ -6,6 +6,7 @@ I build projects at the intersection of **LLMs / generative AI** and **platform 
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**spam-detector**](https://github.com/guirodrigues0987/spam-detector) | Production-grade SMS spam detection API, from training to monitoring: MLflow quality gate for retraining, CI/CD with image publishing, metrics dashboard and drift report. | Python, scikit-learn, FastAPI, Docker, MLflow, Prometheus, Grafana, Evidently |
 | [**ai-news**](https://github.com/guirodrigues0987/ai-news) | Autonomous agent that turns the day's AI news into a podcast episode and emails it. No agent framework, hand-rolled orchestration. | Python, Claude, Gemini, ElevenLabs, Docker, k3s |
 | [**Pendrive_agent_HealthCheck**](https://github.com/guirodrigues0987/Pendrive_agent_HealthCheck) | 100% local system scan agent that runs from a USB drive and uses a local LLM to triage processes, connections and startup items. | Python, llama.cpp, Ollama, psutil |
 | [**pendrive-agent-docs**](https://github.com/guirodrigues0987/pendrive-agent-docs) | Architecture documentation for the agent above: C4 level 2, diagrams as code, and a before/after comparison against the real code. | Mermaid, C4 model |
